@@ -106,6 +106,18 @@ describe('index.html head', () => {
   })
 })
 
+describe('static home text', () => {
+  const section = /<section class="about-hej"[\s\S]*?<\/section>/.exec(html)?.[0] ?? ''
+  const words = section.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean)
+
+  it('puts 150 to 300 words of plain text after the root, with the maker link', () => {
+    expect(words.length).toBeGreaterThanOrEqual(150)
+    expect(words.length).toBeLessThanOrEqual(300)
+    expect(html.indexOf(section)).toBeGreaterThan(html.indexOf('<div id="root"></div>'))
+    expect(section).toContain('<a href="https://cocode.dk/">cocode.dk</a>')
+  })
+})
+
 describe('icons and card', () => {
   it('og.png is a 1200 x 630 PNG under 300 KB', async () => {
     const png = await readBytes('public/og.png')
