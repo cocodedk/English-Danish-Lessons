@@ -88,3 +88,72 @@ body {
     --on-rosa: #0B1730;
   }
 }
+
+/* The plain text under the app (index.html, #about-hej-title): it is in the page before any script runs.
+   Sizes follow ui.content and ui.card; the bottom margin clears the fixed nav on phones. Colours are the tokens above. */
+.about-hej {
+  box-sizing: border-box;
+  width: calc(100% - 40px);
+  max-width: 656px;
+  margin: 24px auto 120px;
+  padding: 20px;
+  border-radius: 22px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.45 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+}
+
+.about-hej h2,
+.about-hej h3 {
+  margin: 0 0 12px;
+  font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.about-hej h2 {
+  font-size: 26px;
+}
+
+.about-hej h3 {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+.about-hej p {
+  margin: 0 0 12px;
+}
+
+.about-hej ol {
+  margin: 0 0 12px;
+  padding-inline-start: 24px;
+}
+
+.about-hej li {
+  margin-bottom: 8px;
+}
+
+.about-hej a {
+  color: var(--fjord);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.about-hej a:focus-visible {
+  outline: 3px solid var(--fjord);
+  outline-offset: 3px;
+}
+
+@media (min-width: 600px) {
+  .about-hej {
+    width: calc(100% - 64px);
+    padding: 24px;
+  }
+}
+
+@media (min-width: 900px) {
+  .about-hej {
+    margin-bottom: 44px;
+  }
+}
