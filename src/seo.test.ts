@@ -148,8 +148,10 @@ describe('icons and card', () => {
 })
 
 describe('search files', () => {
-  it('robots.txt is exactly three lines', async () => {
-    expect(await readText('public/robots.txt')).toBe(`User-agent: *\nAllow: /\nSitemap: ${ORIGIN}sitemap.xml\n`)
+  it('robots.txt allows everyone but the crawlers MITNC-1.0 excludes', async () => {
+    const robots = await readText('public/robots.txt')
+    expect(robots.startsWith(`User-agent: *\nAllow: /\nSitemap: ${ORIGIN}sitemap.xml\n`)).toBe(true)
+    expect(robots).toContain('User-agent: ClaudeBot\nDisallow: /')
   })
 
   it('sitemap.xml lists the one URL in the standard namespace', async () => {
