@@ -57,7 +57,7 @@ export function AboutCards() {
           Built with React, Vite and StyleX. Fonts: Bricolage Grotesque, Atkinson Hyperlegible Next and Noto Sans, under the <ExternalLink href={OFL}>SIL Open Font License</ExternalLink>. The Danish flag icon is the Dannebrog.
         </P>
         <P>
-          Source code on <ExternalLink href={REPO}>GitHub</ExternalLink>, licensed under the Apache License 2.0 (<ExternalLink href={LICENSE_URL}>licence</ExternalLink>).
+          Source code on <ExternalLink href={REPO}>GitHub</ExternalLink>, licensed under MITNC-1.0 (MIT + NO CLAUDE) (<ExternalLink href={LICENSE_URL}>licence</ExternalLink>).
         </P>
       </Card>
       <Card id="about-agents" title="For agents">

@@ -17,4 +17,4 @@ Rules for contributors and agents are in [CLAUDE.md](CLAUDE.md). The look is def
 [docs/design/ART-DIRECTION.md](docs/design/ART-DIRECTION.md). Features are built from the specs in
 [docs/lean/](docs/lean/) by [graph-loop](https://github.com/cocodedk/graph-loop)'s lean loop.
 
-Licensed under the Apache License 2.0.
+Licensed under MITNC-1.0 (MIT + NO CLAUDE), see LICENSE.

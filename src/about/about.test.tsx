@@ -53,7 +53,7 @@ describe('about page', () => {
       ]],
       ['Credits', [
         'Built with React, Vite and StyleX. Fonts: Bricolage Grotesque, Atkinson Hyperlegible Next and Noto Sans, under the SIL Open Font License. The Danish flag icon is the Dannebrog.',
-        'Source code on GitHub, licensed under the Apache License 2.0 (licence).',
+        'Source code on GitHub, licensed under MITNC-1.0 (MIT + NO CLAUDE) (licence).',
       ]],
       ['For agents', [
         'This site declares WebMCP tools on every page, so an agent in your browser can read what is on screen. They are listed in llms.txt.',

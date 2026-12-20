@@ -14,7 +14,7 @@ export const aboutTools: Tool[] = [
       firstPublished: FIRST_PUBLISHED,
       updated: BUILD_DATE,
       source: REPO,
-      license: 'Apache-2.0',
+      license: 'MITNC-1.0',
       danishSource: 'Den Danske Ordbog (ordnet.dk)',
       draft: true,
       privacy: 'browser-only',

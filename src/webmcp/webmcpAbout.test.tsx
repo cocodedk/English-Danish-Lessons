@@ -9,7 +9,7 @@ const ABOUT = {
   firstPublished: '2026-09-30',
   updated: BUILD_DATE,
   source: 'https://github.com/cocodedk/English-Danish-Lessons',
-  license: 'Apache-2.0',
+  license: 'MITNC-1.0',
   danishSource: 'Den Danske Ordbog (ordnet.dk)',
   draft: true,
   privacy: 'browser-only',

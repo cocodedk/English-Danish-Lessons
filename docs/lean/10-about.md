@@ -87,7 +87,7 @@ Cards, in this order, copy final (`{…}` is filled in by code):
 3. **How it works**: `Hear each Danish word, say it out loud, then tap “I said it” to light its window. On a lesson word you can also record yourself and listen back; your recording never leaves your device. The Sounds page covers the letters and sounds English speakers trip on.`
 4. **Where the Danish comes from**: `The pronunciation symbols (IPA) are taken from Den Danske Ordbog (` + external link `ordnet.dk` (to `DDO`) + `). The sound you hear is your own device’s Danish voice reading the word: it is not a recording from the dictionary or from a native speaker, and it can differ from how a Dane says it. The English sound guides are written by hand and are approximate.` · `The Danish and its sound guides are a draft until a Danish speaker has read them. If you spot a mistake, please ` + external link `tell us on GitHub` (to `ISSUES`) + `.`
 5. **Your privacy**: `Hej. saves your name, your progress and your colour choice in this browser only. Nothing is sent anywhere, and there are no accounts, no ads and no tracking.`
-6. **Credits**: `Built with React, Vite and StyleX. Fonts: Bricolage Grotesque, Atkinson Hyperlegible Next and Noto Sans, under the ` + external link `SIL Open Font License` (to `OFL`) + `. The Danish flag icon is the Dannebrog.` · `Source code on ` + external link `GitHub` (to `REPO`) + `, licensed under the Apache License 2.0 (` + external link `licence` (to `LICENSE_URL`) + `).`
+6. **Credits**: `Built with React, Vite and StyleX. Fonts: Bricolage Grotesque, Atkinson Hyperlegible Next and Noto Sans, under the ` + external link `SIL Open Font License` (to `OFL`) + `. The Danish flag icon is the Dannebrog.` · `Source code on ` + external link `GitHub` (to `REPO`) + `, licensed under MITNC-1.0 (MIT + NO CLAUDE) (` + external link `licence` (to `LICENSE_URL`) + `).`
 7. **For agents**: `This site declares WebMCP tools on every page, so an agent in your browser can read what is on screen. They are listed in ` + a plain link `llms.txt` to `./llms.txt` (relative, same tab) + `.`
 
 ## WebMCP
@@ -95,7 +95,7 @@ Cards, in this order, copy final (`{…}` is filled in by code):
 `describe` answers `page: 'about'` with the summary `About Hej.: who made it and when, where the
 Danish comes from, what is stored, and what it is built with.` One new tool, only on this page:
 `get_about` (`readOnlyHint`), input `{}`, answer
-`{ madeBy: 'Babak', site: 'https://cocode.dk', firstPublished: '2026-09-30', updated: string, source: string, license: 'Apache-2.0', danishSource: 'Den Danske Ordbog (ordnet.dk)', draft: true, privacy: 'browser-only' }`
+`{ madeBy: 'Babak', site: 'https://cocode.dk', firstPublished: '2026-09-30', updated: string, source: string, license: 'MITNC-1.0', danishSource: 'Den Danske Ordbog (ordnet.dk)', draft: true, privacy: 'browser-only' }`
 with `updated` the ISO `BUILD_DATE` and `source` the repository URL, both read from the same
 constants the page uses. `public/llms.txt` gets an `## About` section and the sync test keeps it
 equal to the registered names.
